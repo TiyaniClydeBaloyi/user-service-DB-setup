@@ -1,0 +1,19 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables (if you add later)
+.env
+
+# Docker (runtime files, not config)
+*.pid
+
+# Node (only if you add frontend later)
+node_modules/
+
+# Build outputs (future-proofing)
+dist/
+build/
